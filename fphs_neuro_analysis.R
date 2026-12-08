@@ -11,7 +11,7 @@
 ### N: Notes ###
 ###*************
 
-#' @param type neurodegenerative outcome (1: AD, 2: vascular dementia, 3: other dementia, 4: PD, 5: ALS, 6: any dementia, 7: any neurodegenerative)
+#' @param type of neurodegenerative outcome (1: AD, 2: vascular dementia, 3: other dementia, 4: PD, 5: ALS, 6: any dementia, 7: any neurodegenerative)
 #' @param race race of participant (White, Player of Color)
 #' @param age_start age at start of follow-up (2016)
 #' @param age_stop age at end of follow-up (event or censored)
